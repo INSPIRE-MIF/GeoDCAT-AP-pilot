@@ -21,9 +21,9 @@
 
 ## Participants
 
-* Member States: XXX.
-* European Commission: XXX.
-* Contractors: XXX.
+* Member States: Belgium (BE-Flanders), Bulgaria (BG), Croatia (HR), Czech Republic (CZ), Denmark (DK), Finland (FI), France (FR), Germany (DE), Italy (IT), Latvia (LV), and the Netherlands (NL).
+* European Commission: Publications Office of the European Union (OP), Directorate-General for Digital Services SEMIC Group (DIGIT-SEMIC), Directorate-General Joint Research Centre (JRC), and the European Environment Agency (EEA).
+* Contractors: Epsilon Italia.
 
 ## Presentations and recording
 
